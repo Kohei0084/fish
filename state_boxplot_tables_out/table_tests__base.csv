@@ -1,0 +1,5 @@
+test,comparison,statistic,df,p_value,effect_size,effect_size_name,p_value_raw,median_diff_pp,mean_diff_pp,p_value_holm
+"Friedman (paired, 3 states)",In-phase vs Anti-phase vs Non-corr,46.14953271028038,2.0,9.522616636328891e-11,0.8546209761163034,Kendall's W,,,,
+Wilcoxon signed-rank (paired),In-phase vs Anti-phase,12.0,,,,,3.282822627101058e-05,-7.691999999999997,-8.638666666666667,3.282822627101058e-05
+Wilcoxon signed-rank (paired),In-phase vs Non-corr,0.0,,,,,5.601761882966655e-06,-25.743,-26.705925925925925,1.6805285648899966e-05
+Wilcoxon signed-rank (paired),Anti-phase vs Non-corr,1.0,,,,,6.276255272331519e-06,-17.613999999999997,-18.06725925925926,1.6805285648899966e-05

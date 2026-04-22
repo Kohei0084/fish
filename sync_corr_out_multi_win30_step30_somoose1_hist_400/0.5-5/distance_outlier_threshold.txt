@@ -1,0 +1,9 @@
+OUTLIER_MODE = manual
+MANUAL_DIST_THRESHOLD_PIXELS = 400.0
+threshold_pixels = 400.000000
+mean = 543.003369
+median = 180.923936
+q95 = 2486.042303
+q97_5 = 2787.186455
+q99 = 2939.579063
+※ この閾値はウィンドウ除外には使用していません（ラベル分け・CSV集計のみ）

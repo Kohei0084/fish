@@ -1,0 +1,5 @@
+WIN,STEP,thr,test,comparison,statistic,df,p_value,effect_size,effect_size_name,n,p_value_raw,median_diff_pp,mean_diff_pp,p_value_holm
+20,20,400,"Friedman (paired, 3 states)",In vs Anti vs Non,27.981308,2,8.3933644e-07,0.51817238,Kendall's W,27,,,,
+20,20,400,Wilcoxon signed-rank (paired),In vs Anti,24,,,,,27,0.00011918642,-8.1896552,-7.1642755,0.00023837284
+20,20,400,Wilcoxon signed-rank (paired),In vs Non,6,,,,,27,2.0861626e-07,-13.306452,-12.02616,6.2584877e-07
+20,20,400,Wilcoxon signed-rank (paired),Anti vs Non,92,,,,,27,0.018655241,-5.2380952,-4.8618846,0.018655241

@@ -1,0 +1,9 @@
+OUTLIER_MODE = manual
+MANUAL_DIST_THRESHOLD_PIXELS = 400.0
+threshold_pixels = 400.000000
+mean = 492.743285
+median = 179.412985
+q95 = 2382.574823
+q97_5 = 2728.087323
+q99 = 2912.770186
+NOTE: threshold used ONLY for labeling under/over; no window exclusion.

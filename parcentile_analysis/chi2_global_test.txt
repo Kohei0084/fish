@@ -1,0 +1,9 @@
+Chi-square test of independence (group × state)
+chi2 = 4.829, df = 4, p = 0.3053
+
+Expected counts under H0 (same distribution across groups):
+       In_exp  Anti_exp  Noncorr_exp
+group                               
+B      166.22    236.30       378.48
+R      169.20    240.53       385.27
+W      238.58    339.17       543.25

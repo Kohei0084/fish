@@ -1,0 +1,4 @@
+group,In_count,Anti_count,Noncorr_count,In_pct,Anti_pct,Noncorr_pct,n_windows,Out_In_count,Out_Anti_count,Out_Noncorr_count,Out_In_pct,Out_Anti_pct,Out_Noncorr_pct,Out_n_windows
+B,57,55,136,22.984,22.177,54.839,248,23,23,59,21.905,21.905,56.190,105
+R,51,76,146,18.681,27.839,53.480,273,17,18,44,21.519,22.785,55.696,79
+W,61,103,170,18.263,30.838,50.898,334,6,4,11,28.571,19.048,52.381,21

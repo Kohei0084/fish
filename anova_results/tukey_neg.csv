@@ -1,0 +1,4 @@
+group1,group2,meandiff,p-adj,lower,upper,reject
+B,R,0.0128,0.9075,-0.0591,0.0848,False
+B,W,0.0131,0.8732,-0.0491,0.0754,False
+R,W,0.0003,0.9999,-0.0659,0.0665,False
